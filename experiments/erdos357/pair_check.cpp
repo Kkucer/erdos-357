@@ -26,7 +26,7 @@ struct Word {
     return false;
   }
 };
-int main(){
+set<U> seeds(){
   set<U> family;
   for(U w:{0xf29eec6eec6ef29eULL,0xf29eec9eec6ef29eULL,0xf29eec6ef26ef29eULL,
            0xf29eec9ef26ef29eULL,0x79e59e79e59e79e5ULL,0xe59e79e573d6e59eULL,0x73d6e59e79e59e79ULL}){
@@ -40,6 +40,11 @@ int main(){
   U u=0x73ce9e79adb66db9ULL,r=0;
   for(int i=0;i<64;i++)if(u>>i&1)r|=U(1)<<((64-i)%64);
   family.insert(u);family.insert(r);
+  return family;
+}
+#ifndef TEN_CHECK
+int main(){
+  auto family=seeds();
   vector<Word> v;
   for(U w:family){Word a(w);if(!a.hit(a,0))v.push_back(a);}
   printf("self %zu\n",v.size());assert(v.size()==12990);
@@ -49,3 +54,4 @@ int main(){
     printf("offset %d: %d\n",k,count);assert(count==(k==2?0:780));
   }
 }
+#endif
