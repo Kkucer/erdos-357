@@ -65,5 +65,5 @@ int main(int argc,char**){gen();mt19937 rng(357);int count=0;
    for(int j=0;j<4;j++)for(auto& row:O[j]){X[j]=row;if(!ok(Y,X,1<<j))unary=true;}
    if(argc>1&&unary)continue;
    printf("found %d %d d %d s %d first %d\n",trial,count,d,s,first);for(int i=0;i<4;i++)printf("%d %d %d\n",a[i+1],t[i],b[i]);return 0;}
- }printf("tested %d\n",count);
+ }printf("tested %d\n",count);return 0;
 }
