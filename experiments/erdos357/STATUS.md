@@ -4,9 +4,11 @@
 
 ## 下一步
 
-转向 [指数回归](exp_return.md) 非平衡尺度：在短窗对数条件筛出的稀疏 D 上研究 $\log D\ll t\ll\sqrt D$ 的相位回归，尤其利用 t,u 的共同倍数改变 sinh 修正；检查条件分布能否允许筛选范围随 D 增大。不能把固定有限维 Weyl 结论直接用于增长维数。一般合法列没有平滑取整假设。
+研究 [非平衡尺度](exp_multiples.md) 条件密度在更稀疏参数上的局限。优先寻找针对“没有命中”的单侧估计，避免双侧高矩受少数素数相位大量聚集支配；再检查实参数频率高度 $rY$ 的损失。若无法越过这两处，转向一般前缀的多尺度必要条件。原始 Dirichlet 构造的 $L\asymp\log X$ 筛选和所有例外 D 均未排除。
 
 ## 2026-12-28
+
+- [已有严格数学证明] [增长短窗筛选](exp_multiples.md)：任意固定 $0<\beta<1/3$，$L=\lfloor(\log X)^\beta\rfloor$，满足短窗条件的 $\sqrt X\le D\le X$ 中相对密度 1 有 $t,u\asymp\sqrt D/(\log X)^{1/3}$ 的实际碰撞。有限傅里叶核、增长阶矩、整数加厚及共同倍数消去负偏差。[计算实验支持] `exp_multiples_check.py` 负号组 193/256，正号组 0/256。[已形式化验证] `ExpMultiples.lean` 四条中间引理。
 
 - [已有严格数学证明] [平衡尺度零密度](exp_square.md)：$D\in[X,2X)$，$h\le H$，$T,J\ll\sqrt{hD}$ 的碰撞参数至多 $O(XH^4/\log\log X)$（$H^4=o(\log\log X)$）。[计算实验支持] `exp_square_check.py` 15 组。[已形式化验证] `ExpSquare.lean` 四条中间引理。
 
