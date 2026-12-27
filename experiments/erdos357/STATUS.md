@@ -4,9 +4,17 @@
 
 ## 下一步
 
-转向后半段 $(n/2,n]$ 的两种行型（空行与同一非空模板，$m,T$ 同时增长）。先检验稠密行号集合能否保证 [同余提升](rows.md) 所需的两个整窗口均存在；特别检查交替空行、随机缺行。若长窗口被截断，改研究按实际非空行排序后的整行和。
+研究 [素数步长分散界](holes.md) 的剩余障碍：固定 $cq$ 的窗口在同一和值附近能否对应许多不同 $d$？优先攻击行密度随位置近似反比的例子。另需处理 $Q$ 大时整行长度自动分离的问题。
 
 ## 已有证据（2026-12-27）
+
+- [已有严格数学证明] [随机缺行另一路线](holes.md)：$p/m\ge\eta>0,T/p\to\infty$ 时无须限制 $Q$，固定模板合法概率至多 $\exp(-cT/p)$。[已形式化验证] `lean +v4.35.0 experiments/erdos357/Holes.lean` 验证右移代数和有限等差数列相交，均依赖 `propext, Classical.choice, Quot.sound`。`python3 experiments/erdos357/holes_check.py` 在 11880 例中发现 945 例整行和检查漏掉而右移检出的冲突。
+
+- [已有严格数学证明] [素数步长分散界与随机缺行](holes.md)：$G\asymp\min(p,T)\to\infty$，$Q=o(\sqrt G/\log G)$ 时，独立固定概率保留行的合法概率趋零。确定性版本排除行数偏差一致为 $O(\sqrt G)$ 的稠密集合。
+
+- [已有严格数学证明] [局部周期行号差](holes.md)：令 $Q=m/\gcd(m,S)$，$J$ 为非空行号差在固定滞后 $K$ 的不匹配次数。$Q=o(p)$ 且 $Q(J+1)=o(T)$ 时合法集合行密度趋零。
+
+- [已发现反例] 交替和不规则无相邻行均阻断连续整窗口。[已有严格数学证明] [右移公式](holes.md)无需连续行号；若 $Q\ge N$，单独检查整行和自动通过。
 
 - [已有严格数学证明] [任意位置的完全重复段](rows.md)至多 $12\sqrt n$ 行，常数与行宽、模板无关；若有 $J$ 个非空常值段且 $Jm=o(\sqrt n)$ 则零密度。只限行型数但允许 $m=1$ 与原题等价。后半段版本也与原题等价。
 - [已形式化验证] `lean +v4.35.0 experiments/erdos357/Rows.lean` 和 `lean +v4.35.0 experiments/erdos357/Lift.lean`：`prefixBudget`、`rowBudget`、`liftInRows` 均只依赖 `propext, Classical.choice, Quot.sound`。覆盖有限窗口计数和指定行区间的整数提升，未覆盖渐近推论与完整重复段定理。
