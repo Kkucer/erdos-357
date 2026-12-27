@@ -13,7 +13,7 @@ int main(int argc,char**argv){
  vector<Word> a(n+1);
  for(int i=0;i<n;i++){
   auto &w=a[i];int x[40];for(int &v:x)if(scanf("%d",&v)!=1)return 1;
-  for(int t=0;t<30;t++)w.prefix|=U(1)<<x[t];
+  for(int t=0;t<(n==2865?40:30);t++)w.prefix|=U(1)<<x[t];
   for(int t=0;t<=24;t++){int s=0;for(int r=t;r<t+16;r++)s+=x[r];w.mask[s/64]|=U(1)<<(s%64);}
   for(auto &row:w.out){int m,j;if(scanf("%d",&m)!=1)return 1;while(m--){if(scanf("%d",&j)!=1)return 1;row.push_back({j});}row.push_back({n});}
  }
@@ -38,7 +38,7 @@ int main(int argc,char**argv){
    next.push_back(v);mn=min(mn,v-4*e.val);mx=max(mx,v-4*e.val);
   }
   scale*=4;printf("%d %lld %lld %lld %.8f\n",t,(long long)mn,(long long)mx,(long long)scale,double(mn)/scale);
-  if(t==18 && 2000*mn<503*scale)return 2;
+  if(t==18 && 2000*mn<(n==2865?515:503)*scale)return 2;
   int z=0;for(auto &w:a)for(auto &row:w.out){for(auto &e:row)e.val=next[z++];sort(row.begin(),row.end(),[](Edge x,Edge y){return x.val<y.val;});}
  }
 }
