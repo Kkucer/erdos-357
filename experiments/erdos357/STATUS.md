@@ -4,9 +4,15 @@
 
 ## 下一步
 
-研究 [素数步长分散界](holes.md) 的剩余障碍：固定 $cq$ 的窗口在同一和值附近能否对应许多不同 $d$？优先攻击行密度随位置近似反比的例子。另需处理 $Q$ 大时整行长度自动分离的问题。
+研究 [非整行窗口](partial_rows.md) 的投影数能否从 $p^{4/7}$ 提升至正比例：纯单调秩对已被数位构造反驳，需利用不同 $h$ 的匹配来自同一模板的平移。优先检查三重交集的秩链。另检验 [反比密度排除](inverse.md) 能否推广到行号带扰动或 $Q$ 大的情形。
 
 ## 已有证据（2026-12-27）
+
+- [已有严格数学证明] [非整行窗口](partial_rows.md)：$p/m\ge\eta,T\ge C_\eta p$ 时，不限制 $Q$，初等方法至少须删 $\gg_\eta T/\sqrt p$ 行，调用 Katz–Tao 四投影定理改进至 $\gg_\eta T/p^{3/7}$。固定模板独立保留行的合法概率至多 $\exp(-cT/p^{3/7})$。
+- [已形式化验证] `lean +v4.35.0 experiments/erdos357/Projection.lean` 通过三个代数引理，公理均为 `propext, Classical.choice, Quot.sound`。[计算实验支持] `python3 experiments/erdos357/inverse_check.py` 验证 23135 次提升，$q=809$ 的 185 个长度至少有 108 个中段重叠。
+- [已发现反例] [反比密度取整](inverse.md) 使同一端点差为素数 $q$ 的中段覆盖重数达 $\gg q$，阻断仅靠几何压低重数的路线。反例未假设合法性。
+
+- [已有严格数学证明] [反比密度取整模型](inverse.md)：$t_i=\lfloor T\exp(i/(\lambda T))\rfloor$，固定 $0<\lambda\le1$，若 $Q^2=o(T),Q=o(p)$ 则最终碰撞。利用不同整行长度的公差在相邻整数之间以不同速度跳动。
 
 - [已有严格数学证明] [随机缺行另一路线](holes.md)：$p/m\ge\eta>0,T/p\to\infty$ 时无须限制 $Q$，固定模板合法概率至多 $\exp(-cT/p)$。[已形式化验证] `lean +v4.35.0 experiments/erdos357/Holes.lean` 验证右移代数和有限等差数列相交，均依赖 `propext, Classical.choice, Quot.sound`。`python3 experiments/erdos357/holes_check.py` 在 11880 例中发现 945 例整行和检查漏掉而右移检出的冲突。
 
