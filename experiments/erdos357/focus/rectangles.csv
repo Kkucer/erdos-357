@@ -1,0 +1,318 @@
+U,V,multiplicity,result,witness
+,,1,realizable,1+1+1+1+1+1+1+1
+,01,12,realizable,2+1+1+1+1+1+1
+,01 10,6,realizable,2+2+1+1+1+1
+,01 10 23,12,realizable,2+2+2+1+1
+,01 10 23 32,3,realizable,2+2+2+2
+,01 12,24,realizable,2+2+1+1+1+1
+,01 12 20,8,realizable,2+2+2+1+1
+,01 12 23,24,realizable,2+2+2+1+1
+,01 12 23 30,6,realizable,2+2+2+2
+,01 23,12,realizable,2+2+1+1+1+1
+01,,12,realizable,2+1+1+1+1+1+1
+01,02,24,realizable,3+1+1+1+1+1
+01,02 10,24,realizable,3+2+1+1+1
+01,02 10 21,24,realizable,4+2+1+1
+01,02 10 23,24,realizable,3+2+2+1
+01,02 10 23 31,24,realizable,4+2+2
+01,02 10 31,24,realizable,4+2+1+1
+01,02 13,24,realizable,3+2+1+1+1
+01,02 13 20,24,realizable,3+2+2+1
+01,02 13 20 31,24,realizable,4+2+2
+01,02 13 21,24,realizable,4+2+1+1
+01,02 13 21 30,24,realizable,4+2+2
+01,02 13 30,24,realizable,3+2+2+1
+01,02 13 31,24,realizable,4+2+1+1
+01,02 20,24,realizable,3+2+1+1+1
+01,02 20 31,24,realizable,4+2+1+1
+01,02 21,24,realizable,4+1+1+1+1
+01,02 21 30,24,realizable,4+2+1+1
+01,02 23,24,realizable,3+2+1+1+1
+01,02 23 30,24,realizable,3+2+2+1
+01,02 23 31,24,realizable,4+2+1+1
+01,02 30,24,realizable,3+2+1+1+1
+01,02 31,24,realizable,4+1+1+1+1
+01,10,12,realizable,2+2+1+1+1+1
+01,10 21,24,realizable,3+2+1+1+1
+01,10 21 32,24,realizable,3+2+2+1
+01,10 23,24,realizable,2+2+2+1+1
+01,10 23 32,12,realizable,2+2+2+2
+01,12,24,realizable,2+2+1+1+1+1
+01,12 20,24,realizable,2+2+2+1+1
+01,12 20 31,24,realizable,3+2+2+1
+01,12 21,24,realizable,3+2+1+1+1
+01,12 21 30,24,realizable,3+2+2+1
+01,12 23,24,realizable,2+2+2+1+1
+01,12 23 30,24,realizable,2+2+2+2
+01,12 23 31,24,realizable,3+2+2+1
+01,12 30,24,realizable,2+2+2+1+1
+01,12 31,24,realizable,3+2+1+1+1
+01,20,24,realizable,2+2+1+1+1+1
+01,20 31,24,realizable,3+2+1+1+1
+01,20 32,24,realizable,2+2+2+1+1
+01,21,24,realizable,3+1+1+1+1+1
+01,21 32,24,realizable,3+2+1+1+1
+01,23,24,realizable,2+2+1+1+1+1
+01,23 32,12,realizable,2+2+2+1+1
+01 10,,6,realizable,2+2+1+1+1+1
+01 10,02,24,realizable,3+2+1+1+1
+01 10,02 13,12,realizable,3+3+1+1
+01 10,02 13 20,24,realizable,4+3+1
+01 10,02 13 20 31,12,realizable,4+4
+01 10,02 13 21,24,realizable,4+3+1
+01 10,02 13 21 30,12,realizable,4+4
+01 10,02 20,24,realizable,3+3+1+1
+01 10,02 20 31,24,realizable,4+3+1
+01 10,02 21,24,realizable,4+2+1+1
+01 10,02 21 30,24,realizable,4+3+1
+01 10,02 23,24,realizable,3+2+2+1
+01 10,02 23 30,24,realizable,3+3+2
+01 10,02 23 31,24,realizable,4+2+2
+01 10,02 30,24,realizable,3+3+1+1
+01 10,02 31,24,realizable,4+2+1+1
+01 10,20,24,realizable,3+2+1+1+1
+01 10,20 31,12,realizable,3+3+1+1
+01 10,20 32,24,realizable,3+2+2+1
+01 10,23,12,realizable,2+2+2+1+1
+01 10,23 32,6,realizable,2+2+2+2
+01 10 23,,12,realizable,2+2+2+1+1
+01 10 23,02,24,realizable,3+2+2+1
+01 10 23,02 13,24,realizable,4+3+1
+01 10 23,02 13 20,24,cycle,2
+01 10 23,02 13 20 31,24,cycle,2
+01 10 23,02 13 21,24,realizable,7+1
+01 10 23,02 13 21 30,24,realizable,8
+01 10 23,02 13 30,24,realizable,5+3
+01 10 23,02 13 31,24,realizable,4+4
+01 10 23,02 20,24,realizable,4+3+1
+01 10 23,02 20 31,24,realizable,4+4
+01 10 23,02 21,24,realizable,5+2+1
+01 10 23,02 21 30,24,realizable,5+3
+01 10 23,02 30,24,realizable,3+3+2
+01 10 23,02 31,24,realizable,4+2+2
+01 10 23,03,24,realizable,4+2+1+1
+01 10 23,03 20,24,realizable,6+1+1
+01 10 23,03 20 31,24,realizable,7+1
+01 10 23,03 20 32,24,realizable,6+2
+01 10 23,03 21,24,cycle,2
+01 10 23,03 21 30,24,cycle,2
+01 10 23,03 21 32,24,cycle,2
+01 10 23,03 30,24,realizable,4+3+1
+01 10 23,03 31,24,realizable,5+2+1
+01 10 23,03 32,24,realizable,4+2+2
+01 10 23,20,24,realizable,4+2+1+1
+01 10 23,20 31,24,realizable,4+3+1
+01 10 23,20 32,24,realizable,4+2+2
+01 10 23,30,24,realizable,3+2+2+1
+01 10 23,32,12,realizable,2+2+2+2
+01 10 23 32,,3,realizable,2+2+2+2
+01 10 23 32,02,24,realizable,4+2+2
+01 10 23 32,02 13,12,realizable,4+4
+01 10 23 32,02 13 20,24,cycle,2
+01 10 23 32,02 13 20 31,6,cycle,2
+01 10 23 32,02 13 21,24,realizable,8
+01 10 23 32,02 13 21 30,6,cycle,4
+01 10 23 32,02 20,12,realizable,4+4
+01 10 23 32,02 21,24,realizable,6+2
+01 10 23 32,02 31,12,cycle,2
+01 12,,24,realizable,2+2+1+1+1+1
+01 12,02,24,realizable,4+1+1+1+1
+01 12,02 10,24,realizable,5+1+1+1
+01 12,02 10 21,24,realizable,6+1+1
+01 12,02 10 23,24,realizable,5+2+1
+01 12,02 10 23 31,24,realizable,6+2
+01 12,02 10 31,24,realizable,6+1+1
+01 12,02 13,24,realizable,5+1+1+1
+01 12,02 13 20,24,realizable,5+2+1
+01 12,02 13 20 31,24,realizable,6+2
+01 12,02 13 21,24,realizable,6+1+1
+01 12,02 13 21 30,24,realizable,6+2
+01 12,02 13 30,24,realizable,5+2+1
+01 12,02 13 31,24,realizable,6+1+1
+01 12,02 20,24,realizable,4+2+1+1
+01 12,02 20 31,24,realizable,5+2+1
+01 12,02 21,24,realizable,5+1+1+1
+01 12,02 21 30,24,realizable,5+2+1
+01 12,02 23,24,realizable,4+2+1+1
+01 12,02 23 30,24,realizable,4+2+2
+01 12,02 23 31,24,realizable,5+2+1
+01 12,02 30,24,realizable,4+2+1+1
+01 12,02 31,24,realizable,5+1+1+1
+01 12,03,24,realizable,3+2+1+1+1
+01 12,03 10,24,realizable,3+3+1+1
+01 12,03 10 21,24,realizable,4+3+1
+01 12,03 10 21 32,24,realizable,4+4
+01 12,03 10 31,24,realizable,4+3+1
+01 12,03 10 32,24,realizable,4+3+1
+01 12,03 20,24,realizable,3+2+2+1
+01 12,03 20 31,24,realizable,4+2+2
+01 12,03 20 32,24,realizable,3+3+2
+01 12,03 21,24,realizable,4+2+1+1
+01 12,03 21 30,24,realizable,4+2+2
+01 12,03 21 32,24,realizable,4+3+1
+01 12,03 30,24,realizable,3+2+2+1
+01 12,03 31,24,realizable,4+2+1+1
+01 12,03 32,24,realizable,3+3+1+1
+01 12,10,24,realizable,3+2+1+1+1
+01 12,10 21,24,realizable,3+3+1+1
+01 12,10 21 32,24,realizable,4+3+1
+01 12,10 23,24,realizable,3+2+2+1
+01 12,10 23 31,24,realizable,3+3+2
+01 12,10 23 32,24,realizable,4+2+2
+01 12,10 31,24,realizable,3+3+1+1
+01 12,10 32,24,realizable,4+2+1+1
+01 12,13,24,realizable,3+2+1+1+1
+01 12,13 20,24,realizable,3+2+2+1
+01 12,13 20 31,24,realizable,3+3+2
+01 12,13 20 32,24,realizable,4+2+2
+01 12,13 21,24,realizable,3+3+1+1
+01 12,13 21 30,24,realizable,3+3+2
+01 12,13 21 32,24,realizable,4+3+1
+01 12,13 30,24,realizable,3+2+2+1
+01 12,13 31,24,realizable,3+3+1+1
+01 12,13 32,24,realizable,4+2+1+1
+01 12,20,24,realizable,2+2+2+1+1
+01 12,20 31,24,realizable,3+2+2+1
+01 12,20 32,24,realizable,3+2+2+1
+01 12,21,24,realizable,3+2+1+1+1
+01 12,21 30,24,realizable,3+2+2+1
+01 12,21 32,24,realizable,3+3+1+1
+01 12,23,24,realizable,2+2+2+1+1
+01 12,23 30,24,realizable,2+2+2+2
+01 12,23 31,24,realizable,3+2+2+1
+01 12,23 32,24,realizable,3+2+2+1
+01 12,30,24,realizable,2+2+2+1+1
+01 12,31,24,realizable,3+2+1+1+1
+01 12,32,24,realizable,3+2+1+1+1
+01 12 20,,8,realizable,2+2+2+1+1
+01 12 20,02,24,realizable,4+2+1+1
+01 12 20,02 10,24,realizable,6+1+1
+01 12 20,02 10 21,8,cycle,3
+01 12 20,02 10 23,24,realizable,7+1
+01 12 20,02 10 23 31,24,realizable,8
+01 12 20,02 10 31,24,realizable,7+1
+01 12 20,02 13,24,realizable,5+2+1
+01 12 20,02 13 30,24,realizable,5+3
+01 12 20,02 13 31,24,realizable,6+2
+01 12 20,02 23,24,realizable,4+3+1
+01 12 20,02 23 30,24,realizable,4+4
+01 12 20,02 23 31,24,realizable,5+3
+01 12 20,02 30,24,realizable,4+3+1
+01 12 20,02 31,24,realizable,5+2+1
+01 12 20,03,24,realizable,3+2+2+1
+01 12 20,03 30,24,realizable,3+3+2
+01 12 20,03 31,24,realizable,4+2+2
+01 12 20,03 32,24,realizable,3+3+2
+01 12 20,30,24,realizable,3+2+2+1
+01 12 23,,24,realizable,2+2+2+1+1
+01 12 23,02,24,realizable,4+2+1+1
+01 12 23,02 10,24,realizable,5+2+1
+01 12 23,02 10 21,24,realizable,7+1
+01 12 23,02 10 31,24,realizable,6+2
+01 12 23,02 13,24,realizable,6+1+1
+01 12 23,02 13 20,24,realizable,7+1
+01 12 23,02 13 20 31,24,realizable,8
+01 12 23,02 13 21,24,cycle,3
+01 12 23,02 13 21 30,24,cycle,3
+01 12 23,02 13 30,24,realizable,6+2
+01 12 23,02 13 31,24,realizable,7+1
+01 12 23,02 20,24,realizable,4+3+1
+01 12 23,02 20 31,24,realizable,5+3
+01 12 23,02 21,24,realizable,6+1+1
+01 12 23,02 21 30,24,realizable,6+2
+01 12 23,02 30,24,realizable,4+2+2
+01 12 23,02 31,24,realizable,5+2+1
+01 12 23,03,24,realizable,4+2+1+1
+01 12 23,03 10,24,realizable,4+3+1
+01 12 23,03 10 21,24,cycle,2
+01 12 23,03 10 21 32,24,cycle,2
+01 12 23,03 10 31,24,realizable,5+3
+01 12 23,03 10 32,24,realizable,4+4
+01 12 23,03 20,24,realizable,5+2+1
+01 12 23,03 20 31,24,realizable,6+2
+01 12 23,03 20 32,24,realizable,5+3
+01 12 23,03 21,24,cycle,2
+01 12 23,03 21 30,24,cycle,2
+01 12 23,03 21 32,24,cycle,2
+01 12 23,03 30,24,realizable,4+2+2
+01 12 23,03 31,24,realizable,5+2+1
+01 12 23,03 32,24,realizable,4+3+1
+01 12 23,10,24,realizable,3+2+2+1
+01 12 23,10 21,24,realizable,4+3+1
+01 12 23,10 21 32,24,realizable,4+4
+01 12 23,10 31,24,realizable,3+3+2
+01 12 23,10 32,24,realizable,4+2+2
+01 12 23,13,24,realizable,4+2+1+1
+01 12 23,13 20,24,realizable,5+2+1
+01 12 23,13 20 31,24,realizable,5+3
+01 12 23,13 20 32,24,realizable,6+2
+01 12 23,13 21,24,realizable,6+1+1
+01 12 23,13 21 30,24,realizable,6+2
+01 12 23,13 21 32,24,realizable,7+1
+01 12 23,13 30,24,realizable,4+2+2
+01 12 23,13 31,24,realizable,4+3+1
+01 12 23,13 32,24,realizable,5+2+1
+01 12 23,20,24,realizable,3+2+2+1
+01 12 23,20 31,24,realizable,3+3+2
+01 12 23,20 32,24,realizable,3+3+2
+01 12 23,21,24,realizable,4+2+1+1
+01 12 23,21 30,24,realizable,4+2+2
+01 12 23,21 32,24,realizable,4+3+1
+01 12 23,30,24,realizable,2+2+2+2
+01 12 23,31,24,realizable,3+2+2+1
+01 12 23,32,24,realizable,3+2+2+1
+01 12 23 30,,6,realizable,2+2+2+2
+01 12 23 30,02,24,realizable,4+2+2
+01 12 23 30,02 10,24,realizable,6+2
+01 12 23 30,02 10 21,24,realizable,8
+01 12 23 30,02 10 31,24,cycle,3
+01 12 23 30,02 13,24,realizable,6+2
+01 12 23 30,02 13 20,24,realizable,8
+01 12 23 30,02 13 20 31,6,cycle,4
+01 12 23 30,02 20,12,realizable,4+4
+01 12 23 30,02 21,24,realizable,6+2
+01 12 23 30,03,24,realizable,4+2+2
+01 12 23 30,03 10,24,realizable,4+4
+01 12 23 30,03 10 21,24,cycle,2
+01 12 23 30,03 10 21 32,6,cycle,2
+01 12 23 30,03 21,12,cycle,2
+01 23,,12,realizable,2+2+1+1+1+1
+01 23,02,24,realizable,3+2+1+1+1
+01 23,02 10,24,realizable,3+2+2+1
+01 23,02 10 21,24,realizable,5+2+1
+01 23,02 10 31,24,realizable,4+2+2
+01 23,02 13,24,realizable,3+3+1+1
+01 23,02 13 20,24,realizable,4+3+1
+01 23,02 13 20 31,12,realizable,4+4
+01 23,02 13 21,24,realizable,6+1+1
+01 23,02 13 21 30,24,realizable,6+2
+01 23,02 13 30,24,realizable,3+3+2
+01 23,02 13 31,24,realizable,4+3+1
+01 23,02 20,12,realizable,3+3+1+1
+01 23,02 21,24,realizable,5+1+1+1
+01 23,02 21 30,24,realizable,5+2+1
+01 23,02 30,24,realizable,3+2+2+1
+01 23,02 31,24,realizable,4+2+1+1
+01 23,03,24,realizable,4+1+1+1+1
+01 23,03 10,24,realizable,4+2+1+1
+01 23,03 10 21,24,cycle,2
+01 23,03 10 21 32,12,cycle,2
+01 23,03 10 31,24,realizable,5+2+1
+01 23,03 10 32,24,realizable,4+2+2
+01 23,03 12,24,realizable,4+2+1+1
+01 23,03 12 21,24,cycle,2
+01 23,03 12 21 30,12,cycle,2
+01 23,03 12 30,24,realizable,4+2+2
+01 23,03 12 31,24,realizable,5+2+1
+01 23,03 21,12,cycle,2
+01 23,03 30,24,realizable,4+2+1+1
+01 23,03 31,24,realizable,5+1+1+1
+01 23,03 32,24,realizable,4+2+1+1
+01 23,10,24,realizable,2+2+2+1+1
+01 23,10 31,24,realizable,3+2+2+1
+01 23,10 32,12,realizable,2+2+2+2
+01 23,12,24,realizable,2+2+2+1+1
+01 23,12 30,12,realizable,2+2+2+2
+01 23,12 31,24,realizable,3+2+2+1
+01 23,13,24,realizable,3+2+1+1+1
+01 23,13 31,12,realizable,3+3+1+1

@@ -1,0 +1,39 @@
+r198.sha256 24 OK 120cfbbad4e0df310a240bf2b0e3d813375613a835080145ad5e9a92c1dd611c
+SHA256SUMS 4 OK 85c8df790e0eb505d7bdee10ead702e3d02032ce0401101f1d66d974c2f980cf
+states 635697 maxP 17
+legal edges 1050839511 rejected 4156790313 loss0 988116 loss1 823512
+attainment depths 0..30 67658 28110 22775 14235 9882 23012 5667 6046 26829 33066 22239 16836 49585 16281 7923 5901 13672 31567 38094 30451 35074 43473 37028 9930 10893 11207 9260 4657 4080 266 0
+length 6 depth 0 live 540385 extended 928590 key conflicts 0
+length 6 depth 1 live 928590 extended 1533935 key conflicts 632658
+length 6 depth 2 live 901277 extended 1716624 key conflicts 1235080
+length 6 depth 3 live 481544 extended 911437 key conflicts 846140
+length 6 depth 4 live 65297 extended 89508 key conflicts 88242
+length 6 depth 5 live 1266 extended 1266 key conflicts 1266
+length 6 survivors 0
+length 11 depth 0 live 255470 extended 399409 key conflicts 0
+length 11 depth 1 live 399409 extended 477457 key conflicts 211255
+length 11 depth 2 live 266202 extended 430418 key conflicts 197913
+length 11 depth 3 live 232505 extended 405818 key conflicts 403996
+length 11 depth 4 live 1822 extended 3495 key conflicts 3495
+length 11 depth 5 live 0 extended 0 key conflicts 0
+length 11 depth 6 live 0 extended 0 key conflicts 0
+length 11 depth 7 live 0 extended 0 key conflicts 0
+length 11 depth 8 live 0 extended 0 key conflicts 0
+length 11 depth 9 live 0 extended 0 key conflicts 0
+length 11 depth 10 live 0 extended 0 key conflicts 0
+length 11 survivors 0
+block 6 slope 833/1728 max excess in 3m 116844/6912 at 119
+block 11 slope 509/1056 max excess in 3m 72444/4224 at 239
+E_STREAMS_OK
+finite clipped permutation: legal 462 spectra 1386 shifts 20790 absolute tolerance 1e-10
+cyclic box test: exact integer cases 21225
+vector moment finite expansion: exact 1512
+joint Gram: cases 504 max entry error 9.992007221626409e-16 absolute tolerance 1e-10
+Fejer overlap checks 51204 max ratio 1.0502041713269836 absolute tolerance 1e-9
+Lean (version 4.33.0, arm64-apple-darwin24.6.0, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)
+Clipped.lean exit 0 theorems 3 requests 3 reports 3 axioms ['Classical.choice', 'Quot.sound', 'propext']
+StreamLoss.lean exit 0 theorems 3 requests 3 reports 3 axioms ['Classical.choice', 'Quot.sound', 'propext']
+BoxMass.lean exit 0 theorems 2 requests 2 reports 2 axioms ['Classical.choice', 'Quot.sound', 'propext']
+Gram.lean exit 0 theorems 3 requests 3 reports 3 axioms ['Classical.choice', 'Quot.sound', 'propext']
+PositiveMeasure.lean exit 0 theorems 4 requests 4 reports 4 axioms ['Classical.choice', 'Quot.sound', 'propext']
+SlidingGrid.lean exit 0 theorems 4 requests 4 reports 4 axioms ['Classical.choice', 'Quot.sound', 'propext']
